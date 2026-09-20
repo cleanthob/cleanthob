@@ -1,21 +1,40 @@
-<h1 align="left">Olá! Sou Cleantho 👋</h1>
+<div align="center">
 
-###
+# 👋 Olá, eu sou Cleantho
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="60" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="60" alt="linux logo"  />
+### Desenvolvedor Full Stack • React • Next.js • Node.js • TypeScript
+
+<img src="https://media.giphy.com/media/3o7WTG4gQ2kL4qALqU/giphy.gif" width="280" alt="Tech animation">
+
 </div>
 
-###
+---
 
+💻 Foco em **desenvolvimento web**, aplicações modernas e APIs REST.
 
-[![LinkedIn](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg)](https://linkedin.com/in/cleantho-beltrao/)
-[![Gmail](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg)](mailto:cleanthobeltrao@gmail.com)
+🚀 **React • Next.js • TypeScript • Node.js**
 
+🛠️ **NestJS • PostgreSQL • Prisma • Firebase • Docker**
 
-###
+🐍 **Python • Automação**
+
+### ⚡ Tech Stack
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="38"/>
+</p>
+
+### 📫 Contato
+
+<p align="center">
+  <a href="https://linkedin.com/in/cleantho-beltrao/">LinkedIn</a>
+  •
+  <a href="mailto:cleanthobeltrao@gmail.com">Email</a>
+</p>
