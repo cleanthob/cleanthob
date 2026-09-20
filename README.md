@@ -4,7 +4,7 @@
 
 ### Desenvolvedor Full Stack • React • Next.js • Node.js • TypeScript
 
-<img src="https://media.giphy.com/media/3o7WTG4gQ2kL4qALqU/giphy.gif" width="280" alt="Tech animation">
+<img src="https://i.giphy.com/3o7WTG4gQ2kL4qALqU.webp" width="280" alt="Tech animation">
 
 </div>
 
